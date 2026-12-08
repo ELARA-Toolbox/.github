@@ -2,11 +2,12 @@
   <img src=".assets/banner.png" alt="Elara: Efficient Lie-group Algorithms for Flexible Robotic Analysis and Control" style="width:100%;height:auto;max-width:100%;"/>
 </div>
 
-[![View Elara Toolbox on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/183990-elara-flexible-robot-simulation-and-control-toolbox) 
+[![View ELARA - Flexible Robot Simulation and Control Toolbox on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/183990-elara-flexible-robot-simulation-and-control-toolbox)
 [![MATLAB](https://img.shields.io/badge/language-MATLAB-blue.svg)](https://www.mathworks.com/products/matlab.html)
-![GitHub Repo stars](https://img.shields.io/github/stars/ELARA-Toolbox/ELARA?style=social)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![MATLAB Version](https://img.shields.io/badge/MATLAB-R2025b%2B-blue)
-![Work in Progress](https://img.shields.io/badge/status-WIP-orange)
+![GitHub Repo stars](https://img.shields.io/github/stars/ELARA-Toolbox/ELARA?style=social)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786930.svg)](https://doi.org/10.5281/zenodo.24786930)
 
 ## Overview
 
@@ -28,8 +29,6 @@ It combines Lie-group kinematics on SE(3), rigid multibody dynamics, geometrical
 
 The current implementation is available in MATLAB (verified in R2025b) in the [ELARA repository](https://github.com/ELARA-Toolbox/ELARA).
 
-> [!NOTE]  
-> **Work in progress: We are planning some further improvements to increase accessibility. A full release is scheduled for September 2026.**
 
 ## Citation
 
